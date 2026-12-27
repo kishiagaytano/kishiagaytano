@@ -39,16 +39,6 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 <a href="https://kishiagaytano.vercel.app/#workshop"><img src="./assets/pg.webp" width="280" align="top" alt="Procter &amp; Gamble, Cloud Network Automation Engineer Intern, from January 2027"></a><a href="https://kishiagaytano.vercel.app/#workshop"><img src="./assets/globe.webp" width="280" align="top" alt="Globe Telecom, Process Automation and Analytics Intern, August to December 2026"></a><a href="https://kishiagaytano.vercel.app/#workshop"><img src="./assets/flyrank.webp" width="280" align="top" alt="FlyRank AI, Machine Learning Intern, July to August 2026"></a>
 </p>
 
-### What I built there
-
-| Project | What it does | Result |
-| :-- | :-- | :-- |
-| **GR Bulk Loader Generator**<br>Globe Telecom | Checks goods-receipt templates and prepares SAP-ready upload files | 10–&NoBreak;15&nbsp;min → 1–&NoBreak;2&nbsp;min |
-| **Fuel Genset Billing Validation**<br>Globe Telecom | Compares fuel billing with generator run-hours and flags the exceptions | 30&nbsp;min → 1–&NoBreak;3&nbsp;min |
-| **OPEX Reconciliation and Contract Validation Portal**<br>Globe Telecom | Reads scanned lease contracts and payment files into workbooks ready for review (team project) | 30–&NoBreak;60&nbsp;min → 1–&NoBreak;5&nbsp;min |
-| **Site Analysis Automation**<br>Globe Telecom | Joins 12 data feeds into one master file of about 39,000 site rows | Taken over and maintained |
-| **[Wilt](https://github.com/kishiagaytano/wilt)**<br>FlyRank AI | Ranks pages by the clicks they lose, so editors open the right ones first | 8-week machine learning capstone |
-
 <h3 align="center"><picture><img src="./assets/title-skills.webp" width="420" alt="Skills"></picture></h3>
 
 <p align="center">
