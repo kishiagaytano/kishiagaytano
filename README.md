@@ -15,7 +15,7 @@
 
 I'm a Computer Science student specializing in Data Science at FEU Institute of Technology. I treat data science as a form of modern journalism: finding the story hidden in the numbers, understanding why it matters, and communicating it clearly.
 
-<h3 align="center"><img src="./assets/title-projects.webp" width="420" alt="Projects"></h3>
+<h3 align="center"><picture><img src="./assets/title-projects.webp" width="420" alt="Projects"></picture></h3>
 
 <div align="center">
 
@@ -47,7 +47,7 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 
 </details>
 
-<h3 align="center"><img src="./assets/title-experience.webp" width="420" alt="Experience"></h3>
+<h3 align="center"><picture><img src="./assets/title-experience.webp" width="420" alt="Experience"></picture></h3>
 
 <div align="center">
 
@@ -78,7 +78,7 @@ I built [Wilt](https://github.com/kishiagaytano/wilt) as an 8-week machine learn
 
 </details>
 
-<h3 align="center"><img src="./assets/title-skills.webp" width="420" alt="Skills"></h3>
+<h3 align="center"><picture><img src="./assets/title-skills.webp" width="420" alt="Skills"></picture></h3>
 
 <div align="center">
 
