@@ -44,7 +44,7 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/skills-phone.webp">
-  <img src="./assets/skills.webp" width="840" align="top" alt="Programming: Python, SQL, SAS, JavaScript. ML and data: scikit-learn, XGBoost, LightGBM, PyTorch, SHAP. Automation: Apps Script, Power Automate, Excel, Sheets, Tesseract. Platforms: SAS Viya, AWS, Power BI, Tableau, Looker. Methods: forecasting, regression, classification, clustering, validation.">
+  <img src="./assets/skills.webp" width="840" align="top" alt="Programming: Python, SQL, MySQL, DuckDB, SAS, JavaScript, TypeScript. ML and data: pandas, NumPy, SciPy, scikit-learn, XGBoost, LightGBM, TensorFlow, Keras, PyTorch, SHAP, partial dependence and ICE plots. AI and agents: Amazon Bedrock, AgentCore, Strands Agents, CrewAI, LangChain, Cognee, PartyRock. Web and cloud: React, Next.js, FastAPI, GSAP, Three.js, Vite, Zod, Tailwind CSS, Bootstrap, AWS, Git, GitHub, GitHub Actions. Automation and BI: Apps Script, Google Workspace, SAS Viya, Looker Studio, Tableau, Power BI, Matplotlib, Seaborn, Plotly.">
 </picture>
 <br>
 <a href="https://kishiagaytano.vercel.app/">
