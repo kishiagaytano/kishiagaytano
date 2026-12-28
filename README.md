@@ -12,14 +12,14 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 <h3 align="center"><picture><img src="./assets/title-projects.webp" width="420" alt="Projects"></picture></h3>
 
 <p align="center">
-<a href="https://kishiagaytano.vercel.app/#forest">
+<a href="https://kishiagaytano.vercel.app/">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/threshold-phone.svg">
   <img src="./assets/threshold.svg" width="840" align="top" alt="Threshold of Urban Biodiversity Collapse. A forecasting pipeline that joins 1.36 million bird records with satellite data on light, vegetation, heat and rain, and turns the tipping point into lighting-policy recommendations. SAS Viya, LightGBM, Google Earth Engine. Global Champion, The Curiosity Cup 2026.">
 </picture>
 </a>
 <br>
-<a href="https://epilag.vercel.app"><img src="./assets/epilag.webp" width="420" align="top" alt="EpiLag-PH. Forecasts dengue 2 to 8 weeks ahead for every province and region, and ranks where each peso prevents the most cases. Python, LightGBM, SHAP, JavaScript. National Champion, PJDSC 2026."></a><a href="https://kishiagaytano.vercel.app/#forest"><img src="./assets/avilight.webp" width="420" align="top" alt="AviLight. A web app that forecasts where and when bird life will rise or fall across Metro Manila under artificial light. Python, PHP, XGBoost, TensorFlow. Best Thesis, FEU Tech CS Expo 2026."></a>
+<a href="https://epilag.vercel.app"><img src="./assets/epilag.webp" width="420" align="top" alt="EpiLag-PH. Forecasts dengue 2 to 8 weeks ahead for every province and region, and ranks where each peso prevents the most cases. Python, LightGBM, SHAP, JavaScript. National Champion, PJDSC 2026."></a><a href="https://kishiagaytano.vercel.app/"><img src="./assets/avilight.webp" width="420" align="top" alt="AviLight. A web app that forecasts where and when bird life will rise or fall across Metro Manila under artificial light. Python, PHP, XGBoost, TensorFlow. Best Thesis, FEU Tech CS Expo 2026."></a>
 <br>
 <a href="https://kishiagaytano.github.io/archeon/"><img src="./assets/archeon.webp" width="280" align="top" alt="Archeon. Remembers why a codebase was built the way it is, by turning its history into a graph of decisions. Python, Cognee. Cognee × WeMakeDevs Hackathon 2026."></a><a href="https://github.com/kishiagaytano/caserelay-agentcore"><img src="./assets/caserelay.webp" width="280" align="top" alt="CaseRelay. One lead agent and four specialists that answer returns, refunds and policy questions for a store. Python, Strands Agents, Amazon Bedrock AgentCore. AWS AI Agent Engineer Nanodegree Capstone."></a><a href="https://kishiagaytano.github.io/wilt/"><img src="./assets/wilt.webp" width="280" align="top" alt="Wilt. Ranks web pages by how far their clicks fall below what their search position predicts. Python, DuckDB, scikit-learn. FlyRank AI Capstone."></a>
 </p>
