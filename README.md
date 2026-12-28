@@ -12,7 +12,7 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 <h3 align="center"><picture><img src="./assets/title-projects.webp" width="420" alt="Projects"></picture></h3>
 
 <p align="center">
-<a href="https://kishiagaytano.vercel.app/">
+<a href="https://kishiagaytano.vercel.app/#forest">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/threshold-phone.svg">
   <img src="./assets/threshold.svg" width="840" align="top" alt="Threshold of Urban Biodiversity Collapse. A forecasting pipeline that joins 1.36 million bird records with satellite data on light, vegetation, heat and rain, and turns the tipping point into lighting-policy recommendations. SAS Viya, LightGBM, Google Earth Engine. Global Champion, The Curiosity Cup 2026.">
