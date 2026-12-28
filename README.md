@@ -19,7 +19,7 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 </picture>
 </a>
 <br>
-<a href="https://github.com/Romeo-04/epilag"><img src="./assets/epilag.webp" width="420" align="top" alt="EpiLag-PH. Forecasts dengue 2 to 8 weeks ahead for every province and region, and ranks where each peso prevents the most cases. Python, LightGBM, SHAP, JavaScript. National Champion, PJDSC 2026."></a><a href="https://github.com/kishiagaytano/avilight"><img src="./assets/avilight.webp" width="420" align="top" alt="AviLight. A web app that forecasts where and when bird life will rise or fall across Metro Manila under artificial light. Python, PHP, XGBoost, TensorFlow. Best Thesis, FEU Tech CS Expo 2026."></a>
+<a href="https://github.com/Romeo-04/epilag"><img src="./assets/epilag.webp" width="420" align="top" alt="EpiLag-PH. Forecasts dengue 2 to 8 weeks ahead for every province and region, and ranks where each peso prevents the most cases. Python, LightGBM, SHAP, JavaScript. National Champion, PJDSC 2026."></a><a href="https://kishiagaytano.vercel.app/#forest"><img src="./assets/avilight.webp" width="420" align="top" alt="AviLight. A web app that forecasts where and when bird life will rise or fall across Metro Manila under artificial light. Python, PHP, XGBoost, TensorFlow. Best Thesis, FEU Tech CS Expo 2026."></a>
 <br>
 <a href="https://github.com/kishiagaytano/archeon"><img src="./assets/archeon.webp" width="280" align="top" alt="Archeon. Remembers why a codebase was built the way it is, by turning its history into a graph of decisions. Python, Cognee. Cognee × WeMakeDevs Hackathon 2026."></a><a href="https://github.com/kishiagaytano/caserelay-agentcore"><img src="./assets/caserelay.webp" width="280" align="top" alt="CaseRelay. One lead agent and four specialists that answer returns, refunds and policy questions for a store. Python, Strands Agents, Amazon Bedrock AgentCore. AWS AI Agent Engineer Nanodegree Capstone."></a><a href="https://github.com/kishiagaytano/wilt"><img src="./assets/wilt.webp" width="280" align="top" alt="Wilt. Ranks web pages by how far their clicks fall below what their search position predicts. Python, DuckDB, scikit-learn. FlyRank AI Capstone."></a>
 </p>
@@ -32,6 +32,9 @@ I'm a Computer Science student specializing in Data Science at FEU Institute of 
 | [**SortLine**](https://github.com/kishiagaytano/sortline-flows) | A chatbot that sends each message to a ticket, an answer or a human | Amazon Bedrock Flows, AWS Lambda, DynamoDB | AWS AI Agent Engineer Nanodegree |
 | [**PipeScript**](https://github.com/kishiagaytano/pipescript) | A small language in which cleaning data reads like a sentence | Python, FastAPI | Programming Languages Final Project, FEU Tech |
 | [**Keepsake**](https://kishiagaytano.vercel.app/#forest) | An in-store personalization engine that helps SK-II turn a first visit into a second | Vite | Finalist, P&G Next AIdeathon 2026 |
+| [**Risk Weave**](https://github.com/kishiagaytano/risk-weave) | Decides which auto loans to approve by weighing expected interest against expected loss | Python, XGBoost, scikit-learn, SAS Viya | SAS Hackathon 2026, Student Track |
+| [**rePlay**](https://github.com/kishiagaytano/replay) | A game that replays real information crises, so players practise telling what is true | React, TypeScript | UNESCO Youth Hackathon 2026 |
+| [**Gradient FORGE**](https://github.com/kishiagaytano/gradient-forge) | Two notebooks that take beginners from zero code to a finished data investigation | Python, pandas, Matplotlib, Google Colab | Workshop for 50 participants, ACM FEU Tech |
 
 <h3 align="center"><picture><img src="./assets/title-experience.webp" width="420" alt="Experience"></picture></h3>
 
